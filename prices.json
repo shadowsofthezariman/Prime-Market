@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T21:30:45.689224+00:00",
+  "updated": "2026-12-01T04:20:45.084967+00:00",
   "expensive": [
     {
       "slug": "vauban",
       "name": "Vauban",
-      "avg_price": 109
+      "avg_price": 110
     },
     {
       "slug": "limbo",
@@ -14,17 +14,7 @@
     {
       "slug": "nekros",
       "name": "Nekros",
-      "avg_price": 90
-    },
-    {
-      "slug": "oberon",
-      "name": "Oberon",
       "avg_price": 89
-    },
-    {
-      "slug": "loki",
-      "name": "Loki",
-      "avg_price": 88
     },
     {
       "slug": "chroma",
@@ -32,51 +22,61 @@
       "avg_price": 85
     },
     {
+      "slug": "oberon",
+      "name": "Oberon",
+      "avg_price": 84
+    },
+    {
       "slug": "octavia",
       "name": "Octavia",
-      "avg_price": 84
+      "avg_price": 79
+    },
+    {
+      "slug": "garuda",
+      "name": "Garuda",
+      "avg_price": 76
+    },
+    {
+      "slug": "loki",
+      "name": "Loki",
+      "avg_price": 75
+    },
+    {
+      "slug": "zephyr",
+      "name": "Zephyr",
+      "avg_price": 75
     },
     {
       "slug": "khora",
       "name": "Khora",
       "avg_price": 74
-    },
-    {
-      "slug": "zephyr",
-      "name": "Zephyr",
-      "avg_price": 72
-    },
-    {
-      "slug": "nezha",
-      "name": "Nezha",
-      "avg_price": 71
     }
   ],
   "cheapest": [
     {
       "slug": "gyre",
       "name": "Gyre",
-      "avg_price": 18
+      "avg_price": 23
     },
     {
       "slug": "lavos",
       "name": "Lavos",
-      "avg_price": 19
-    },
-    {
-      "slug": "xaku",
-      "name": "Xaku",
-      "avg_price": 22
-    },
-    {
-      "slug": "caliban",
-      "name": "Caliban",
-      "avg_price": 22
+      "avg_price": 25
     },
     {
       "slug": "yareli",
       "name": "Yareli",
-      "avg_price": 25
+      "avg_price": 26
+    },
+    {
+      "slug": "caliban",
+      "name": "Caliban",
+      "avg_price": 28
+    },
+    {
+      "slug": "protea",
+      "name": "Protea",
+      "avg_price": 30
     }
   ]
 }
