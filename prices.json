@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T21:39:06.898980+00:00",
+  "updated": "2026-12-06T21:34:29.665792+00:00",
   "expensive": [
     {
       "slug": "vauban",
       "name": "Vauban",
-      "avg_price": 109
+      "avg_price": 108
     },
     {
       "slug": "limbo",
@@ -12,61 +12,56 @@
       "avg_price": 96
     },
     {
-      "slug": "nekros",
-      "name": "Nekros",
-      "avg_price": 88
-    },
-    {
       "slug": "loki",
       "name": "Loki",
-      "avg_price": 84
+      "avg_price": 89
+    },
+    {
+      "slug": "nekros",
+      "name": "Nekros",
+      "avg_price": 89
     },
     {
       "slug": "oberon",
       "name": "Oberon",
-      "avg_price": 83
+      "avg_price": 84
     },
     {
       "slug": "chroma",
       "name": "Chroma",
-      "avg_price": 82
-    },
-    {
-      "slug": "garuda",
-      "name": "Garuda",
       "avg_price": 80
-    },
-    {
-      "slug": "zephyr",
-      "name": "Zephyr",
-      "avg_price": 76
     },
     {
       "slug": "octavia",
       "name": "Octavia",
-      "avg_price": 76
+      "avg_price": 77
     },
     {
-      "slug": "khora",
-      "name": "Khora",
-      "avg_price": 76
+      "slug": "valkyr",
+      "name": "Valkyr",
+      "avg_price": 74
+    },
+    {
+      "slug": "zephyr",
+      "name": "Zephyr",
+      "avg_price": 73
+    },
+    {
+      "slug": "garuda",
+      "name": "Garuda",
+      "avg_price": 72
     }
   ],
   "cheapest": [
     {
       "slug": "lavos",
       "name": "Lavos",
-      "avg_price": 19
+      "avg_price": 20
     },
     {
       "slug": "gyre",
       "name": "Gyre",
-      "avg_price": 21
-    },
-    {
-      "slug": "yareli",
-      "name": "Yareli",
-      "avg_price": 24
+      "avg_price": 20
     },
     {
       "slug": "caliban",
@@ -74,9 +69,14 @@
       "avg_price": 24
     },
     {
-      "slug": "protea",
-      "name": "Protea",
-      "avg_price": 28
+      "slug": "yareli",
+      "name": "Yareli",
+      "avg_price": 25
+    },
+    {
+      "slug": "xaku",
+      "name": "Xaku",
+      "avg_price": 27
     }
   ]
 }
