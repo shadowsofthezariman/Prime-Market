@@ -48,6 +48,7 @@ WEAPON_SETS = [
     ("zhuge",             "Zhuge",             "primary",   None),
     ("afentis",             "Afentis",             "primary",   None),
     ("steflos",             "Steflos",             "primary",   None),
+    ("rauta", "Rauta", "primary", None),
 
     # ── SECONDARY ────────────────────────────────────────────────────────────
     ("afuris",            "Afuris",            "secondary", None),
@@ -124,6 +125,7 @@ WEAPON_SETS = [
     ("venka",             "Venka",             "melee",     None),
     ("volnus",            "Volnus",            "melee",     None),
     ("corufell",             "Corufell",             "melee",   None),
+    ("vitrica",             "Vitrica",          "melee",    None),
 
     # ── ARCHGUN ──────────────────────────────────────────────────────────────
     ("corvas",            "Corvas",            "archgun",   None),
