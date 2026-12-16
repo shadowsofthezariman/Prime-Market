@@ -1,30 +1,25 @@
 {
-  "updated": "2026-12-16T06:51:48.625183+00:00",
+  "updated": "2026-12-16T21:58:57.927620+00:00",
   "expensive": [
     {
       "slug": "kullervo",
       "name": "Kullervo",
-      "avg_price": 110
+      "avg_price": 118
     },
     {
       "slug": "vauban",
       "name": "Vauban",
-      "avg_price": 108
+      "avg_price": 110
     },
     {
       "slug": "nekros",
       "name": "Nekros",
-      "avg_price": 88
+      "avg_price": 97
     },
     {
       "slug": "limbo",
       "name": "Limbo",
-      "avg_price": 88
-    },
-    {
-      "slug": "oberon",
-      "name": "Oberon",
-      "avg_price": 84
+      "avg_price": 92
     },
     {
       "slug": "chroma",
@@ -34,29 +29,34 @@
     {
       "slug": "octavia",
       "name": "Octavia",
+      "avg_price": 79
+    },
+    {
+      "slug": "loki",
+      "name": "Loki",
       "avg_price": 78
     },
     {
       "slug": "zephyr",
       "name": "Zephyr",
-      "avg_price": 75
+      "avg_price": 78
     },
     {
-      "slug": "wukong",
-      "name": "Wukong",
-      "avg_price": 70
+      "slug": "oberon",
+      "name": "Oberon",
+      "avg_price": 77
     },
     {
       "slug": "garuda",
       "name": "Garuda",
-      "avg_price": 70
+      "avg_price": 77
     }
   ],
   "cheapest": [
     {
       "slug": "lavos",
       "name": "Lavos",
-      "avg_price": 18
+      "avg_price": 20
     },
     {
       "slug": "gyre",
@@ -71,12 +71,12 @@
     {
       "slug": "caliban",
       "name": "Caliban",
-      "avg_price": 23
+      "avg_price": 26
     },
     {
       "slug": "xaku",
       "name": "Xaku",
-      "avg_price": 24
+      "avg_price": 27
     }
   ]
 }
