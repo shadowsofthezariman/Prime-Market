@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-17T18:46:14.656040+00:00",
+  "updated": "2026-12-18T18:31:42.393203+00:00",
   "expensive": [
     {
       "slug": "vauban",
       "name": "Vauban",
-      "avg_price": 106
+      "avg_price": 105
     },
     {
       "slug": "kullervo",
       "name": "Kullervo",
-      "avg_price": 98
-    },
-    {
-      "slug": "limbo",
-      "name": "Limbo",
-      "avg_price": 94
+      "avg_price": 96
     },
     {
       "slug": "nekros",
       "name": "Nekros",
-      "avg_price": 91
+      "avg_price": 90
+    },
+    {
+      "slug": "limbo",
+      "name": "Limbo",
+      "avg_price": 88
     },
     {
       "slug": "oberon",
       "name": "Oberon",
-      "avg_price": 84
+      "avg_price": 85
     },
     {
       "slug": "chroma",
       "name": "Chroma",
-      "avg_price": 84
-    },
-    {
-      "slug": "zephyr",
-      "name": "Zephyr",
-      "avg_price": 76
-    },
-    {
-      "slug": "garuda",
-      "name": "Garuda",
-      "avg_price": 76
+      "avg_price": 82
     },
     {
       "slug": "octavia",
       "name": "Octavia",
-      "avg_price": 75
+      "avg_price": 77
     },
     {
-      "slug": "nezha",
-      "name": "Nezha",
+      "slug": "khora",
+      "name": "Khora",
       "avg_price": 73
+    },
+    {
+      "slug": "loki",
+      "name": "Loki",
+      "avg_price": 71
+    },
+    {
+      "slug": "zephyr",
+      "name": "Zephyr",
+      "avg_price": 71
     }
   ],
   "cheapest": [
@@ -59,24 +59,24 @@
       "avg_price": 20
     },
     {
-      "slug": "gyre",
-      "name": "Gyre",
-      "avg_price": 20
-    },
-    {
-      "slug": "caliban",
-      "name": "Caliban",
-      "avg_price": 23
-    },
-    {
       "slug": "yareli",
       "name": "Yareli",
       "avg_price": 24
     },
     {
+      "slug": "caliban",
+      "name": "Caliban",
+      "avg_price": 24
+    },
+    {
+      "slug": "gyre",
+      "name": "Gyre",
+      "avg_price": 24
+    },
+    {
       "slug": "protea",
       "name": "Protea",
-      "avg_price": 30
+      "avg_price": 29
     }
   ]
 }
