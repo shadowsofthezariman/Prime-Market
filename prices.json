@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-23T19:45:01.005524+00:00",
+  "updated": "2026-12-24T19:43:47.025609+00:00",
   "expensive": [
     {
       "slug": "vauban",
       "name": "Vauban",
-      "avg_price": 97
-    },
-    {
-      "slug": "nekros",
-      "name": "Nekros",
-      "avg_price": 91
+      "avg_price": 99
     },
     {
       "slug": "kullervo",
       "name": "Kullervo",
-      "avg_price": 87
+      "avg_price": 94
+    },
+    {
+      "slug": "nekros",
+      "name": "Nekros",
+      "avg_price": 92
     },
     {
       "slug": "oberon",
@@ -22,34 +22,34 @@
       "avg_price": 86
     },
     {
-      "slug": "chroma",
-      "name": "Chroma",
-      "avg_price": 77
+      "slug": "octavia",
+      "name": "Octavia",
+      "avg_price": 85
     },
     {
       "slug": "limbo",
       "name": "Limbo",
-      "avg_price": 76
+      "avg_price": 79
     },
     {
-      "slug": "octavia",
-      "name": "Octavia",
-      "avg_price": 76
-    },
-    {
-      "slug": "garuda",
-      "name": "Garuda",
-      "avg_price": 75
+      "slug": "zephyr",
+      "name": "Zephyr",
+      "avg_price": 72
     },
     {
       "slug": "khora",
       "name": "Khora",
-      "avg_price": 74
+      "avg_price": 72
     },
     {
-      "slug": "loki",
-      "name": "Loki",
-      "avg_price": 73
+      "slug": "chroma",
+      "name": "Chroma",
+      "avg_price": 71
+    },
+    {
+      "slug": "garuda",
+      "name": "Garuda",
+      "avg_price": 71
     }
   ],
   "cheapest": [
@@ -71,12 +71,12 @@
     {
       "slug": "yareli",
       "name": "Yareli",
-      "avg_price": 24
+      "avg_price": 23
     },
     {
-      "slug": "protea",
-      "name": "Protea",
-      "avg_price": 29
+      "slug": "styanax",
+      "name": "Styanax",
+      "avg_price": 27
     }
   ]
 }
